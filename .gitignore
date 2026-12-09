@@ -1,0 +1,27 @@
+# Build output
+out/
+*.class
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*~
+
+# Local environment and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*
